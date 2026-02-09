@@ -138,20 +138,6 @@
       <change afterPath="$PROJECT_DIR$/../EVENT-CHAIN-MARKETPLACE/frontend/src/environments/environment-default.ts" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../EVENT-CHAIN-MARKETPLACE/frontend/src/environments/environment-docker.ts" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../EVENT-CHAIN-MARKETPLACE/frontend/src/environments/environment-production.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/alfaeays/HomeController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/templates/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/compute.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/install-nginx.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/key-pair.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/outputs.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/provider.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/security-group.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/terraform.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/terraform.tfvars" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/variables.tf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/terraform/vpc.tf" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../JENKINS-MASTER/JENKINS-DEMO-PROJECT-01/.gitattributes" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../JENKINS-MASTER/JENKINS-DEMO-PROJECT-01/.gitignore" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../JENKINS-MASTER/JENKINS-DEMO-PROJECT-01/deployment/docker/Dockerfile" afterDir="false" />
@@ -530,6 +516,8 @@
       <change beforePath="$PROJECT_DIR$/../DEVOPS-PRACTICES/DEV-SEC-OPS-DEMO/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../DEVOPS-PRACTICES/DEV-SEC-OPS-DEMO/docker-compose.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../DEVOPS-PRACTICES/DEV-SEC-OPS-DEMO/src/main/java/com/alfarays/resource/WelcomeResource.java" beforeDir="false" afterPath="$PROJECT_DIR$/../DEVOPS-PRACTICES/DEV-SEC-OPS-DEMO/src/main/java/com/alfarays/resource/WelcomeResource.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../DEVOPS-PRACTICES/DEV-SEC-OPS-DEMO/src/main/resources/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../DEVOPS-PRACTICES/DEV-SEC-OPS-DEMO/src/main/resources/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/terraform/security-group.tf" beforeDir="false" afterPath="$PROJECT_DIR$/terraform/security-group.tf" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../DEVOPS/DAY-01/backend/src/main/resources/application-dev.yml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../../DSA/com.alsarays.app/MASTERCLASS/twodarray/Main.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../../DSA/com.alsarays.app/MASTERCLASS/twodarray/TwoDArray.java" beforeDir="false" />
@@ -660,7 +648,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
@@ -685,7 +673,7 @@
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "Spring Boot.BackendApplication.executor": "Run",
-    "git-widget-placeholder": "rupesh-dev",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -718,7 +706,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1770606001897</updated>
-      <workItem from="1770606003963" duration="4924000" />
+      <workItem from="1770606003963" duration="11774000" />
     </task>
     <servers />
   </component>
